@@ -1,8 +1,6 @@
-this class implements the interface edge data.
+this class implements the interface node_data.
 
-The interface represents the set of operations applicable on a 
-directional edge(src,dest) in a (directional) weighted graph.
-return The id(int) of the source node of this edge:
+This interface represents the set of operations applicable on a node (vertex) in a (directional) weighted graph:
 
 return The id(int) of the destination node of this edge.
 
