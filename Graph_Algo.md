@@ -1,13 +1,29 @@
 this class implements the interface graph_algorithms
 
 
-
-
 This interface represents the "regular" Graph Theory algorithms including:
- *  clone();
+ * clone();
  * init(String file_name);
  * save(String file_name);
  * isConnected();
  * double shortestPathDist(int src, int dest);
  * List<Node> shortestPath(int src, int dest);
 
+public void init(graph g)~>Init this set of algorithms on the parameter - graph.  enter the graph you want to use the algorithm on.
+
+public graph copy()~>Compute a deep copy of this graph.create a new graph and add all the node and edge of the original graph.
+
+public void init(String file_name)~>Init a graph from file.enter the graph you want to use the algorithm on from a file.
+
+public void save(String file_name)~>Saves the graph to a file. craete a new file txt that contain the graph data.
+
+public boolean isConnected()~>Returns true if and only if (iff) there is a valid path from EVREY node to each other node.
+take the start node and enters him and his neighbor to a PriorityQueue. remove the peek node and enters the neighbor of the first in the Queue. the purpose is to close a circle with the first node (we save his data). if a circle i complete the graph is connected. else not.
+
+public double shortestPathDist(int src, int dest)~>returns the length of the shortest path between src to dest.
+use the shortestPath function and compute the weight
+
+public List<node_data> shortestPath(int src, int dest)~>returns the the shortest path between src to dest. see https://en.wikipedia.org/wiki/Shortest_path_problem. we use the same idea of the isConnected() function but while visiting each node we update the weigth and save which node gave us the weigth. after visiting all the nodes we go to the dest, enter the arr who gave him the weight. go to this node and enter the arr who gave him the weight and so on until the src.
+
+
+public List<node_data> TSP(List<Integer> targets)~>computes a relatively short path which visit each node in the targets List.can visit a node more than once. choose a randoom node fron the list. look for the closest node and enter to the list. return the action on the node enterd the list.
