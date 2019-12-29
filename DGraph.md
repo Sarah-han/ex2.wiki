@@ -1,4 +1,4 @@
-this class implements the interface node_data.
+this class implements the interface graph.
 
 we use 3 hashMap to build a new data structrue of graph.
 
