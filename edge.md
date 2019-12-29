@@ -19,4 +19,4 @@ return the "tag" value(int) Temporal data (aka color: e,g, white, gray, black)
 
 Addition to the interface:
 
- 2 diffrent constructor. 
+ 2 diffrent constructors.
