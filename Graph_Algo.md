@@ -1,5 +1,6 @@
-this class implements the interface graph_algorithms
+### this class implements the interface graph_algorithms
 
+### methods:
 
 This interface represents the "regular" Graph Theory algorithms including:
  * clone();
@@ -24,6 +25,5 @@ public double shortestPathDist(int src, int dest)~>returns the length of the sho
 use the shortestPath function and compute the weight
 
 public List<node_data> shortestPath(int src, int dest)~>returns the the shortest path between src to dest. see https://en.wikipedia.org/wiki/Shortest_path_problem. we use the same idea of the isConnected() function but while visiting each node we update the weigth and save which node gave us the weigth. after visiting all the nodes we go to the dest, enter the arr who gave him the weight. go to this node and enter the arr who gave him the weight and so on until the src.
-
 
 public List<node_data> TSP(List<Integer> targets)~>computes a relatively short path which visit each node in the targets List.can visit a node more than once. choose a randoom node fron the list. look for the closest node and enter to the list. return the action on the node enterd the list.
