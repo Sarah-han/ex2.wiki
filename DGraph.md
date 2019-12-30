@@ -1,14 +1,15 @@
-this class implements the interface graph.
+### this class implements the interface graph.
 
 we use 3 hashMap to build a new data structrue of graph.
 
 first hashMaph contains the nodes(vertex)~>HashMap<id, node_data> HashNode.
 
-second and Third contains the edges. the data of the the hashMap is a hashMap~><src, HashMap<dest, edge_data>> HashEdge
+second and Third contains the edges. the data of the the hashMap is a hashMap~> <src, HashMap<dest, edge_data>> HashEdge
 
 3 counters for MC,node size,edge size.
 
 
+### methods:
 
 This interface represents a directional weighted graph.
 The interface has a road-system or communication network in mind - and support a large number of nodes (over 100,000).
