@@ -1,11 +1,11 @@
-Welcome to the ex2 wiki!
+#Welcome to the ex2 wiki!
  
-This is a joint project in the framework of computer science studies.
+##This is a joint project in the framework of computer science studies.
 
-The goal of the project is to create a data structure that will save graph data.
+###The goal of the project is to create a data structure that will save graph data.
 
-the project includes the following class:
-edge.
+*@the project includes the following class:
+*edge.*
 node.
 DGraph.
 Graph_algo.
