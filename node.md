@@ -1,4 +1,6 @@
-this class implements the interface node_data.
+### this class implements the interface node_data.
+
+### methods:
 
 This interface represents the set of operations applicable on a node (vertex) in a (directional) weighted graph:
 
@@ -20,10 +22,7 @@ public int getTag()~>Temporal data (aka color: e,g, white, gray, black)
 
 public void setTag(int t)~>Allow setting the "tag" value for temporal marking an node .
 
-
-
-
-Addition to the interface:
+### Addition to the interface:
 
 2 differents contractors
 
