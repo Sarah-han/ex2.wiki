@@ -9,6 +9,7 @@ The goal of the project is to create a data structure that will save graph data.
 * node.
 * DGraph.
 * Graph_algo.
+* Gui
 
 ### each class implement the following interfaces (by order of calss):
 * edge_data.
