@@ -16,7 +16,7 @@ The goal of the project is to create a data structure that will save graph data.
 * graph.
 * graph_algorithems.
 
-### GUI- 
+### GUI: 
 
 this calss helps see the graph you created in a visible way.
 
