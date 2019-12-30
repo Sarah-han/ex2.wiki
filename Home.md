@@ -9,7 +9,7 @@ The goal of the project is to create a data structure that will save graph data.
 * node.
 * DGraph.
 * Graph_algo.
-* Gui
+* Gui.
 
 ### each class implement the following interfaces (by order of calss):
 * edge_data.
@@ -27,8 +27,12 @@ in addition the project contains 2 JUnit for the class DGraph and class Graph_al
 
  Point 3D, Range, StdDraw
 
+### example:
+
+![](https://imgur.com/a/fkCMrBZ)
+
 for more info of the classes and there implmntation you can look on eche class separately.
 
-Hope you enjoy and find benefit in the project.
+Hope you enjoy and find benefit in the project. 
 
 Niv and Sarah.
