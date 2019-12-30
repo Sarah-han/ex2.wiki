@@ -1,4 +1,6 @@
-this class implements the interface edge data.
+### this class implements the interface edge data.
+
+### methods:
 
 The interface represents the set of operations applicable on a 
 directional edge(src,dest) in a (directional) weighted graph:
@@ -18,7 +20,7 @@ public void setTag(int t)~> Allow setting the "tag" value(int) for temporal mark
 public int getTag()~> return the "tag" value(int) Temporal data (aka color: e,g, white, gray, black) 
 
 
-Addition to the interface:
+### Addition to the interface:
 
  2 diffrent constructors.
 
