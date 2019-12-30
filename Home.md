@@ -5,22 +5,26 @@
 The goal of the project is to create a data structure that will save graph data.
 
 ### the project includes the following class:
-edge.
-node.
-DGraph.
-Graph_algo.
+* edge.
+* node.
+* DGraph.
+* Graph_algo.
 
 ### each class implement the following interfaces (by order of calss):
-edge_data.
-node_data.
-graph.
-graph_algorithems.
+* edge_data.
+* node_data.
+* graph.
+* graph_algorithems.
 
-### GUI- this calss helps see the graph you created in a visible way.
+### GUI- 
+
+this calss helps see the graph you created in a visible way.
 
 in addition the project contains 2 JUnit for the class DGraph and class Graph_algo.
 
-### utils used are: Point 3D, Range, StdDraw
+### utils used are:
+
+ Point 3D, Range, StdDraw
 
 for more info of the classes and there implmntation you can look on eche class separately.
 
