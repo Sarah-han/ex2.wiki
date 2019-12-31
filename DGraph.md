@@ -2,7 +2,7 @@
 
 we use 3 hashMap to build a new data structrue of graph.
 
-first hashMaph contains the nodes(vertex)~>HashMap<id, node_data> HashNode.
+first hashMap contains the nodes(vertex)~>HashMap<id, node_data> HashNode.
 
 second and Third contains the edges. the data of the the hashMap is a hashMap~> <src, HashMap<dest, edge_data>> HashEdge
 
