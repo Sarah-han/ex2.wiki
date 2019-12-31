@@ -5,11 +5,11 @@
 The goal of the project is to create a data structure that will save graph data.
 
 ### the project includes the following class:
-* edge.
-* node.
-* DGraph.
-* Graph_algo.
-* Gui.
+* [edge](https://github.com/Sarah-han/ex2/wiki/edge)
+* [node](https://github.com/Sarah-han/ex2/wiki/node)
+* [DGraph.](https://github.com/Sarah-han/ex2/wiki/DGraph)
+* [Graph algo](https://github.com/Sarah-han/ex2/wiki/Graph_Algo)
+* [Gui](https://github.com/Sarah-han/ex2/wiki/GUI)
 
 ### each class implement the following interfaces (by order of calss):
 * edge_data.
