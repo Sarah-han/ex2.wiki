@@ -37,7 +37,7 @@ return a pointer (shallow copy) for the collection representing all the edges ge
 public node_data removeNode(int key)~>run in O(n) time.Delete the node (with the given ID) from the graph -and removes all edges which starts or ends at this node. if the node exist delete all egde the node is src or dest. updata edge size. delete the node .updata node size.
 
 
-public edge_data removeEdge(int src, int dest)~>run in O(1) time.Delete the edge from the graph. remove the edge if exsit fron the HashMap. updata edge size
+public edge_data removeEdge(int src, int dest)~>run in O(1) time.Delete the edge from the graph. remove the edge if exsit from the HashMap. updata edge size
 
 public int nodeSize()~>run in O(1) time.return the number of vertices (nodes) in the graph.
 
