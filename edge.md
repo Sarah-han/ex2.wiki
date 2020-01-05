@@ -26,6 +26,6 @@ public int getTag()~> return the "tag" value(int) Temporal data (aka color: e,g,
 
  public edge(edge e){;}~>copy constructor.
 
-public edge(int src, int dest, double w) {;}~>Default constructor
+public edge(int src, int dest, double w) {;}~> constructor
 
 public edge(){}~>Empty constructor
