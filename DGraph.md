@@ -1,5 +1,8 @@
 ### this class implements the interface graph.
 
+
+### Addition to the interface:
+
 we use 3 hashMap to build a new data structrue of graph.
 
 first hashMap contains the nodes(vertex)~>HashMap<id, node_data> HashNode.
