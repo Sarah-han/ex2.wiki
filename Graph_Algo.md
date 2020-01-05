@@ -4,7 +4,7 @@
 
  2 diffrent constructors.
 
-public Graph_Algo(graph g)~>Default constructor
+public Graph_Algo(graph g)~> constructor
 
 public Graph_Algo(){}~>Empty Constructor
 
