@@ -28,7 +28,7 @@ public void setTag(int t)~>Allow setting the "tag" value for temporal marking an
 
 public node(node n) {;}~>copy constructor.
 
-public node(int key, Point3D location,double weight) {;}~>Default constructor
+public node(int key, Point3D location,double weight) {;}~> constructor
 
  public node(){}~> Empty constructor
  
