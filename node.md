@@ -24,9 +24,11 @@ public void setTag(int t)~>Allow setting the "tag" value for temporal marking an
 
 ### Addition to the interface:
 
-2 differents contractors
+3 differents contractors
 
-public node(node n) {;}
+public node(node n) {;}~>copy constructor.
 
-public node(int key, Point3D location,double weight) {;}
+public node(int key, Point3D location,double weight) {;}~>Default constructor
+
+ public node(){}~> Empty constructor
  
