@@ -26,4 +26,7 @@ use the shortestPath function and compute the weight. if not found return -1.
 
 public List<node_data> shortestPath(int src, int dest)~>returns the the shortest path between src to dest. see https://en.wikipedia.org/wiki/Shortest_path_problem. we use the same idea of the isConnected() function for visiting all nodes in the graph,but while visiting each node we update the Weight and save which node gave us the Weight. after visiting all the nodes we go to the dest, enter the list who gave him the weight. go to this node and enter the list who gave him the weight and so on until the src. we revers the order to return the list in the right order. if way is not found return null.
 
-public List<node_data> TSP(List<Integer> targets)~>computes a relatively short path which visit each node in the targets List.can visit a node more than once. choose a randoom node fron the list. look for the closest node and enter to the list. return the action on the node enterd the list. return null.
+public List<node_data> TSP(List<Integer> targets)~>this TSP Method Would check if the List of Targets given is "isConnected" and then Would return approximately the shortest Path Between all targets list, if there is duplicates in targets list it would count all the duplicates as one because we need to pass all the dots of the list min one time and it doesnt matter if some node key is given 10 times or just one because we already pass on him once.
+ if there is no Exist short path or the targets List in not connected, the Method return null.
+ Method receive targets List of Integer src--> n1-->n2-->...dest. 
+return an approximately the shortest path between given targets list
